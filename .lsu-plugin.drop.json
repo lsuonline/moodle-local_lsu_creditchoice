@@ -1,0 +1,15 @@
+{
+  "schema": 2,
+  "component": "local_lsu_creditchoice",
+  "path": "local/lsu_creditchoice",
+  "versions": [
+    {
+      "version": "2026102200",
+      "current": true,
+      "release": "0.3.0-Conscientious_Catahoula"
+    }
+  ],
+  "sourcetype": "lsu-internal",
+  "provenance": "LSU_BUILT",
+  "upstream": null
+}
